@@ -1,8 +1,8 @@
 PortSystem          1.0
 
 name                msodbcsql17
-version             17.10.2.1
-revision            2
+version             17.12.1.1
+revision            0
 categories          databases
 platforms           {darwin any}
 supported_archs     arm64 x86_64
@@ -13,19 +13,19 @@ description         ODBC Driver for Microsoft(R) SQL Server(R).
 long_description    ODBC Driver for Microsoft(R) SQL Server(R).
 
 homepage            https://learn.microsoft.com/sql/connect/odbc/microsoft-odbc-driver-for-sql-server
-master_sites        https://download.microsoft.com/download/1/9/A/19AF548A-6DD3-4B48-88DC-724E9ABCEB9A/
+master_sites        https://download.microsoft.com/download/c7154c9f-8384-412c-9a0d-aa794e229e2a/
 
 if {${os.arch} eq "i386"} {
     distname        ${name}-${version}-amd64
-    checksums       rmd160  57399db0ecb5b308f555c17d6389b09263f82721 \
-                    sha256  83dc6f02ceb2191e91aab0b547b41364d3961730e5c52566fe75e7351e566918 \
-                    size    839474
+    checksums       rmd160  7cf1c4354eef10e99e5d0bb991e195e9b4a63643 \
+                    sha256  7f37809beeb810b34121c038e069003864f8c51a8bb327d7ab0c7de75214a941 \
+                    size    849501
     set oldprefix   /usr/local
 } else {
     distname        ${name}-${version}-arm64
-    checksums       rmd160  6acec6f2e623f3161758a2da927b1dda0f748c97 \
-                    sha256  bf06df596ef5ed30c6d34f2e0969e964df32fa5dca81955c991d02d8ef600e7a \
-                    size    754996
+    checksums       rmd160  d3a8c9b3c6f6a1c02da3479ec601d2c633af433b \
+                    sha256  38902d6101b4995e95a8ff3abeba44371d117f126d272fc052c50509be8b5004 \
+                    size    762856
     set oldprefix   /opt/homebrew
 }
 
