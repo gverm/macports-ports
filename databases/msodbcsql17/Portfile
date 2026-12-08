@@ -64,3 +64,6 @@ post-activate {
 pre-deactivate {
     system "odbcinst -u -d -n \"ODBC Driver 17 for SQL Server\""
 }
+
+livecheck.url       https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver17
+livecheck.regex     {Release number: (17(?:\.\d+)+)}
